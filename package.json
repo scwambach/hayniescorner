@@ -23,7 +23,7 @@
     "next-sanity": "^13.5.2",
     "next-sanity-image": "^6.2.0",
     "nextjs-progressbar": "^0.0.16",
-    "nodemailer": "^10.6.10",
+    "nodemailer": "^10.6.11",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-intersection-observer": "^11.0.1",
